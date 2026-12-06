@@ -1,0 +1,158 @@
+#table_container {
+    font-family: Calibri, Arial, sans-serif;
+    width: 80%;
+    margin: 40px auto;
+    background: #fff;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.3);
+}
+
+
+#container_btn a,
+button,
+.form_buttons a {
+    display: inline-block;
+    cursor: pointer;
+    border: none;
+    padding: 8px 12px;
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 12px;
+    color: #fff;
+    text-decoration: none;
+    line-height: normal;
+    box-sizing: border-box;
+}
+
+#container_btn {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+    padding: 15px 10px;
+}
+
+.btn-consol {
+    background: #c08a00;
+}
+
+.btn-del {
+    background: #ff0000;
+}
+
+.btn-add {
+    background: #00b300;
+}
+
+.btn-blue,
+.form_buttons a {
+    background: #0070c0;
+    padding: 10px 24px;
+    font-size: 15px;
+}
+
+#container_btn a:hover,
+button:hover,
+.form_buttons a:hover {
+    opacity: 0.85;
+}
+
+#container_btn a:active,
+button:active,
+.form_buttons a:active {
+    transform: scale(0.97);
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #007bba;
+    color: #fff;
+    padding: 10px;
+    font-size: 14px;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    font-size: 13px;
+}
+
+.col_number {
+    text-align: center;
+    width: 60px;
+}
+
+.col_chkbox {
+    text-align: center;
+    width: 70px;
+}
+
+.col_text {
+    text-align: left;
+}
+
+#container_summary {
+    display: flex;
+    justify-content: space-between;
+    background: #eee;
+    padding: 0 10px;
+    font-size: 13px;
+    border-bottom: 1px solid #ddd;
+}
+
+#container_summary p {
+    margin: 8px 0;
+}
+
+
+.form_page {
+    font-family: Calibri, Arial, sans-serif;
+    width: 450px;
+    max-width: 90%;
+    margin: 40px auto;
+    padding: 20px 30px;
+    background: #fff;
+    border: 2px solid #000;
+}
+
+.form_page h2 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.form_group {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    margin: 15px 0;
+}
+
+.form_group label {
+    width: 70px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.form_group input {
+    flex: 1;
+    min-width: 0;
+    padding: 6px;
+    border: 1px solid #333;
+}
+
+.form_buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+pre {
+    white-space: pre-wrap;
+    word-break: break-word;
+    font-size: 14px;
+}
